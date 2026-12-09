@@ -1,0 +1,17 @@
+{
+  "name": "triagem-chamados-ia",
+  "version": "1.0.0",
+  "description": "API que usa IA (Gemini) para classificar chamados de suporte de TI: categoria, prioridade, resumo e primeiro passo sugerido.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "demo": "node --env-file-if-exists=.env src/demo.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.9"
+  },
+  "author": "Rodolfo Abrahão de Araújo",
+  "license": "MIT"
+}

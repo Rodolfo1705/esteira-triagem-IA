@@ -1,0 +1,18 @@
+### Verifica se a API está no ar
+GET http://localhost:3000/health
+
+### Triagem de um chamado
+POST http://localhost:3000/chamados/triagem
+Content-Type: application/json
+
+{
+  "texto": "A impressora do financeiro parou e o sistema de folha não abre. Meu e-mail é maria@cliente.com.br"
+}
+
+### Erro esperado: texto vazio
+POST http://localhost:3000/chamados/triagem
+Content-Type: application/json
+
+{
+  "texto": ""
+}
